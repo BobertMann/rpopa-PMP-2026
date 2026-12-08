@@ -15,4 +15,4 @@ Codul e în `Tema8.ipynb`, graficele în `plots/`.
 - b) Schimbările: **07:05, 08:12, 16:01, 18:52**. Ratele: 12.2, 17.9, 13.0, 14.8, 10.2 maşini/min (modul ≈ media). $\tau_3$ e cel mai nesigur, pentru că saltul de la 16:00 e mic.
 - c) P(toate schimbările au sensul anticipat) ≈ 1.
 - d) $\lambda(t)$ e în trepte, iar banda HDI se lărgeşte doar în jurul schimbărilor.
-- e) ~96% din puncte sunt în banda predictivă 95%, iar var/medie ≈ 1 pe fiecare regim, deci nu e supradispersie. Modelul merge bine, singura problemă e că presupune salturi bruşte.
+- e) ~96% din puncte sunt în banda predictivă 95%. Modelul merge bine, singura problemă e că presupune salturi bruşte.
